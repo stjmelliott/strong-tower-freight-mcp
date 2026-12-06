@@ -1,0 +1,38 @@
+{
+  "name": "strong-tower-freight-mcp",
+  "version": "1.0.0",
+  "description": "Zero-auth Model Context Protocol (MCP) server for ANSI X12 freight EDI validation, U.S. EIA diesel FSC, USDOT FMCSA carrier census, LTL NMFC density, lane economics, and Freight AI governance by Strong Tower Consulting, LLC.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Scott Elliott <support@strongtoweronline.com> (https://strongtoweronline.com/)",
+  "homepage": "https://strongtoweronline.com/ai-consulting",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/stjmelliott/strong-tower-freight-mcp.git"
+  },
+  "bin": {
+    "strong-tower-freight-mcp": "./bin/mcp-stdio.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/mcp.test.mjs",
+    "start": "node bin/mcp-stdio.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "freight",
+    "trucking",
+    "logistics",
+    "x12",
+    "edi",
+    "fmcsa",
+    "diesel",
+    "ltl",
+    "nmfc",
+    "tms",
+    "strong-tower-consulting"
+  ]
+}

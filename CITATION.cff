@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Strong Tower Consulting Freight Intelligence MCP Server"
+message: "If you use this Model Context Protocol server or its bundled federal freight benchmark datasets, please cite it using these metadata."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Strong Tower Consulting, LLC"
+    website: "https://strongtoweronline.com/leadership/scott-elliott"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: "MIT"
+url: "https://strongtoweronline.com/ai-consulting"
+repository-code: "https://github.com/stjmelliott/strong-tower-freight-mcp"
+abstract: "Zero-authentication Streamable HTTP and stdio Model Context Protocol (MCP) server exposing ANSI ASC X12 freight EDI validation, U.S. EIA Form EIA-888 diesel FSC math, USDOT FMCSA 50-state active motor carrier census aggregates, LTL NMFC Docket 2025-1 density classification, carrier lane economics, and 12-Factor Freight AI governance scoring."
+keywords:
+  - "model-context-protocol"
+  - "mcp-server"
+  - "freight-technology"
+  - "ansi-x12-edi"
+  - "fmcsa"
+  - "eia-diesel"
+  - "strong-tower-consulting"
