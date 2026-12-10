@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/stjmelliott/strong-tower-freight-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/stjmelliott/strong-tower-freight-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-7a1f2e.svg)](./LICENSE)
+[![Strong Tower Freight Mcp on AI Agents Listing](https://aiagentslisting.com/strong-tower-freight-mcp/badge.svg?claim=84be6af6370074728ba646941bdbc1ba)](https://aiagentslisting.com/mcp/strong-tower-freight-mcp)
 
 Zero-authentication **Model Context Protocol (MCP)** server (remote **Streamable HTTP** + local **stdio** + **GHCR container**) published by [Strong Tower Consulting](https://strongtoweronline.com/) (**Strong Tower Consulting, LLC**, Forest City, Iowa; founded July 29, 2008; Minnesota Business File `2948628-2`; serving North American motor carriers, LTL fleets, and freight brokers for more than 18 years).
 
